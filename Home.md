@@ -1,47 +1,29 @@
-# WAFS Project
-//intro text
+# 📱 WAFS Project 📱
+In dit vak gaan we een web applicatie bouwen en leren hoe deze werken door zo min mogelijk libraries, frameworks of andere bronnen te importen (vanilla) en zoveel mogelijk het browser platform te gebruiken door middel van HTML, CSS & JavaScript.
+Het eindresultaat is een modulaire, single page web app (SPA), beoordeeld op jouw niveau en eigen leerdoelen.
+De bedoeling is om een web app te bouwen die data ophaalt van een externe API, deze manipuleert om te tonen in de UI van de App, hoe abstract dan ook. Je gaat bekende patterns leren toe passen bij het bouwen en testen van de applicatie voor een eigen "WebSite" en een gezamenlijke "Team App". Nog nooit heb je zo snel kunnen prototypen als nadat je hebt leren werken met de browser en haar talen. Daarnaast zal je tijdloze kennis opdoen over het de aard en het gebruik van data, datastructuren, algoritmes, libraries, frameworks en de werking van het web.
 
-## 🎯 Features
-Ik heb ervoor gekozen om te focussen op een aantal features. in de tabel hieronder kun je ze bekijken:
+## ⚡️ Opdracht
+1. Bouw je eigen SPA/WebSite met externe data van een API, minimaal 1 micro interactie.
+2. Een TeamApp met een verzameling van alle losse websites van je teamleden
+
+## 🎯 Micro interacties
+Ik heb ervoor gekozen om te focussen op een aantal kleine microinteracties. in de tabel hieronder kun je ze bekijken:
 
 | Features | 
 | ----------- | 
-| Horizontal scrolling | 
-| Geojson gebruiken |
-| Maps inladen |
-| Beeswarm plot gebruiken |
+| Parralex effectm op "mousemove" | 
+| Smooth fade-in effecten met observer |
+| Flip-over-cards effect op click |
+| 3D modelling met Spline |
 
 ## 🚀 Dit Project Gebruiken?
 Om de app te gebruiken moet je deze repository clonen. gebruik de volgende commando in jouw Terminal:
 ```
-git clone https://github.com/Kboere/Tech-Track-23-24
+git clone https://github.com/Kboere/web-app-from-scratch-2324.git
 ```
 
-Nadat je dit hebt gedaan is het noodzakelijk om alle **NPM Packages** te downloaden. Deze kun je zien in de package.json file onder "dependencies". Gebruik hiervoor:
-```
-$ npm install (naam van package)
-```
-### Developing
-
-Nadat je alles hebt geinstallerd en gedownload kun je een "development server" aanmaken, doe doe je op deze manier in je Terminal:
-
-```bash
-npm run dev
-
-# or start the server and open the app in a new browser tab
-npm run dev -- --open
-```
-
-### Building
-
-Om een productie versie te maken van je project doe je:
-
-```bash
-npm run build
-```
-Je kan het resultaat bekijken met `npm run preview`.
-
-## GEFELICITEERD!🎉  je kunt het D3.js project gaan gebruiken!
+## GEFELICITEERD!🎉  je kunt het WAFS project gaan gebruiken!
 
 ## ✍🏻 Auteur
 Dit project is gemaakt door Kevin Boere
