@@ -12,7 +12,7 @@ Ik heb ervoor gekozen om te focussen op een aantal kleine microinteracties. in d
 
 | Features | 
 | ----------- | 
-| Parralex effectm op "mousemove" | 
+| Parallex effect op "mousemove" | 
 | Smooth fade-in effecten met observer |
 | Flip-over-cards effect op click |
 | 3D modelling met Spline |
