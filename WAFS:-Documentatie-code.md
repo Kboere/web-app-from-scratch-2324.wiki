@@ -315,7 +315,7 @@ updateDuckImages();
 ***
 
 ## Function 5: swmimming duck
-This is a CSS animated function.
+This is a CSS animation of a swimming duck.
 
 <table>
 <tr>
