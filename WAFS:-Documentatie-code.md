@@ -82,7 +82,7 @@ function handleMove(e) {
 ***
 
 ## Function 2: Fade-in effect
-When loading the website for the first time, you get to experience a parallex-like/3D effect where you can interact with the multiple layers inside this section. The duck is clickable and shows a list of data that is being loaded in... 
+To experience a better time scrolling down the page i wrote a function that animates articles into the window when exceede a amount of pixels. So now they will slide-in.
 
 <table>
 <tr>
@@ -124,6 +124,65 @@ const observeElements = new IntersectionObserver(entries => {
 elements.forEach(element => {
     observeElements.observe(element);
 });
+```
+  
+</td>
+</tr>
+</table>
+
+***
+
+## Function 3: Random duck API
+In this section I wanted to load rondom duck images for projects there have been done
+
+<table>
+<tr>
+<td>
+
+![projects](https://github.com/Kboere/web-app-from-scratch-2324/assets/112857604/c4911746-af47-492c-ba8f-64c923be46dc)
+
+</td>
+</tr>
+<tr>
+<td>
+
+```js
+// -----------------------------------------------------------------------
+// Function to random GET duck images and display then in flipboxes
+// -----------------------------------------------------------------------
+
+// Flipbox elementen variabelen
+const duckImages = document.querySelectorAll('.flip-box-front img');
+
+// Async Function to fetch random duck images
+// only fetch 3 (count=3) else the amount of fetch-able images will be exceeded to quick and no images will be fetched. there is how ever a back-up image
+async function fetchDuckImages() {
+    try {
+        const response = await fetch('https://api.unsplash.com/photos/random?query=duck&count=3&client_id=client-id-hier');
+        const data = await response.json();
+        return data;
+    } catch (error) {
+        console.error('Error fetching duck images:', error);
+    }
+}
+
+// async Function to update duck images
+// Store random duck images in a variable
+// Then for every random image (3), put them in a ".flip-box-front img" with the correct src an alt attribute or put "duck image if there is no description
+async function updateDuckImages() {
+    try {
+        const imagesData = await fetchDuckImages();
+        imagesData.forEach((imageData, index) => {
+            duckImages[index].src = imageData.urls.regular;
+            duckImages[index].alt = imageData.alt_description || 'Duck Image';
+        });
+    } catch (error) {
+        console.error('Error updating duck images:', error);
+    }
+}
+
+// Initial load of duck images
+updateDuckImages();
 ```
   
 </td>
