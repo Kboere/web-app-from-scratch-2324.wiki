@@ -1,0 +1,133 @@
+# Documentation of code
+In this part of the documentation for this project, I describe and explain the functions that I wrote for interactions you can do in my website. 
+
+## Function 1: Parallex effect
+When loading the website for the first time, you get to experience a parallex-like/3D effect where you can interact with the multiple layers inside this section. The duck is clickable and shows a list of data that is being loaded in... 
+
+<table>
+<tr>
+<td>
+
+![parallex](https://github.com/Kboere/web-app-from-scratch-2324/assets/112857604/5241172e-c418-4a9c-a8a8-f27a53701839)
+
+</td>
+</tr>
+<tr>
+<td>
+
+```js
+// -----------------------------------------------------------------------
+// Function for moving the different layers with a "mousemove" and using Intersection Observer for a 3D/parallex effect
+// -----------------------------------------------------------------------
+
+// Parallex element variables
+const parallaxElements = document.querySelectorAll(".para-class");
+const section = document.querySelector('#parallex');
+let xValue = 0;
+let yValue = 0;
+
+// Create a new Intersection Observer function
+// Then for every movenment with "mousemove" or "touchmove" (mobile), execute the function "handleMove"
+// Also if the section is only 80% visible remove the eventlistener so the handleMove wont work
+const observer = new IntersectionObserver((entries) => {
+    entries.forEach(entry => {
+        if (entry.intersectionRatio >= 0.80) {
+            window.addEventListener("mousemove", handleMove);
+            window.addEventListener("touchmove", handleMove);
+        } else {
+            window.removeEventListener("mousemove", handleMove);
+            window.removeEventListener("touchmove", handleMove);
+        }
+    });
+}, { threshold: 0.80 });
+
+observer.observe(section);
+
+// on a "event" (e) calculate the amount of px the Y and X-axis should move 
+// this should be calculated from the middle of the screen
+function handleMove(e) {
+    let xValue, yValue;
+    if (e.type === "mousemove") {
+        xValue = e.clientX - window.innerWidth / 2;
+        yValue = e.clientY - window.innerHeight / 2;
+    } else if (e.type === "touchmove") {
+        xValue = e.touches[0].clientX - window.innerWidth / 2;
+        yValue = e.touches[0].clientY - window.innerHeight / 2;
+    }
+
+    // limit the movement for the mouse or touch for a better experience
+    const maxXValue = 200;
+    const maxYValue = 200;
+    xValue = Math.max(-maxXValue, Math.min(maxXValue, xValue));
+    yValue = Math.max(-maxYValue, Math.min(maxYValue, yValue));
+
+    console.log(xValue, yValue);
+
+    // Now loop over every layer
+    // Then read the elements data-attributes for the Y and X-axis given in the html and put it in a variable
+    // Then transform every element with "transform: translate()' which calculates how much the layer should move
+    parallaxElements.forEach((el) => {
+        let speedX = el.dataset.speedx;
+        let speedY = el.dataset.speedy;
+
+        el.style.transform = `translateX(calc(-50% + ${-xValue * speedX}px)) translateY(calc(-50% + ${yValue * speedY}px))`;
+    });
+}
+```
+  
+</td>
+</tr>
+</table>
+
+***
+
+## Function 2: Fade-in effect
+When loading the website for the first time, you get to experience a parallex-like/3D effect where you can interact with the multiple layers inside this section. The duck is clickable and shows a list of data that is being loaded in... 
+
+<table>
+<tr>
+<td>
+
+![career](https://github.com/Kboere/web-app-from-scratch-2324/assets/112857604/469c0c39-bcf6-4907-bd34-83337981ed7b)
+
+</td>
+</tr>
+<tr>
+<td>
+
+```js
+// -----------------------------------------------------------------------
+// Function to show timeline articles when the appear in the window
+// -----------------------------------------------------------------------
+
+// Timeline element variable
+// select all articles in timeline section
+const elements = document.querySelectorAll('.timeline article');
+
+// Create a new Intersection Observer function for timeline articles
+// Add a class when article is in screen (CSS for animation)
+// Also wait until screen is 150px scrolled down and the show article using "rootmargin"
+const observeElements = new IntersectionObserver(entries => {
+    entries.forEach(entry => {
+        // find the target
+        const targetElement = entry.target;
+
+        if (entry.isIntersecting) {
+            targetElement.classList.add('visible');
+        }
+    });
+}, {
+    rootMargin: '-150px 0px'
+});
+
+// For every element in the timeline (article) observe and execute function
+elements.forEach(element => {
+    observeElements.observe(element);
+});
+```
+  
+</td>
+</tr>
+</table>
+
+***
