@@ -65,4 +65,27 @@ Wednesday is started with creating all 0f the HTML part for whole of my project.
 
 ***
 
-## Thursday 8 Feb. 2024 <a name="content4"></a>
+## Monday 12 Feb. 2024 <a name="content6"></a>
+Monday we started with the team on our project. We had made some little sketches, but I decided to make a little design to give more of a feeling to it. After that I made a start of the project by creating all the files we needed and made a template so the other ones only had to play with CSS animation. The fetching part was something Quinten would do, but everything else was done
+
+### What did I do:
+- Making a little design
+- Making a template
+- Making the darkmode button
+
+### What did I Struggle with:
+- The CSS animation we wanted to make was quit easy but positioning was a bit of struggle since I had a overlapping issue with other DOM elements. Together with Quiten we resolved the problem
+
+
+***
+
+
+## Tuesday 13 Feb. 2024 <a name="content7"></a>
+Today is started with cleaning up all the browser tabs I had open and writing all of my sources done that I had used as far. Also Realised after seeing some CSS animations that part of my JS code could be removed and so I did. Instead of 60 extra lines of JS i only had 6 more CSS lines, so a HUUGEE improvement! Also helped with the team-part of the project. made some changes in the repo so that others could clone the right repo and could made their own branch. Also fixed the documentation of the last 3 days I had worked on the project.
+
+### What did I do:
+- Writing documentation
+- cleaning up and adding some CSS animations
+
+### What did I Struggle with:
+- Nothing really, most of all of the work was pretty much done
