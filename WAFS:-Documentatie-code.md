@@ -8,7 +8,7 @@ With this feature i wanted to show the corresponding duck data that suits my ava
 <tr>
 <td>
 
-![datalist](https://github.com/Kboere/web-app-from-scratch-2324/assets/112857604/3cd335f9-e0ea-429d-a294-2bec58fd5e3b)
+<img src="https://github.com/Kboere/web-app-from-scratch-2324/assets/112857604/3cd335f9-e0ea-429d-a294-2bec58fd5e3b" alt="datalist" width="300">
 
 </td>
 </tr>
