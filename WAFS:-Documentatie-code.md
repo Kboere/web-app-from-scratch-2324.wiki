@@ -218,35 +218,43 @@ To experience a better time scrolling down the page i wrote a function that anim
 <tr>
 <td>
 
-```js
-// -----------------------------------------------------------------------
-// Function to show timeline articles when the appear in the window
-// -----------------------------------------------------------------------
+```CSS
+/* ----------------------------------------------------------------------- */
+/* Function to show timeline articles when the appear in the window */
+/* ----------------------------------------------------------------------- */
 
-// Timeline element variable
-// select all articles in timeline section
-const elements = document.querySelectorAll('.timeline article');
+/* article items  */
+.career .timeline article:nth-child(odd) {
+    left: 80%;
+    opacity: 0;
+    margin-left: 60px;
 
-// Create a new Intersection Observer function for timeline articles
-// Add a class when article is in screen (CSS for animation)
-// Also wait until screen is 150px scrolled down and the show article using "rootmargin"
-const observeElements = new IntersectionObserver(entries => {
-    entries.forEach(entry => {
-        // find the target
-        const targetElement = entry.target;
+    /* add the animation*/
+    /* add "animation-timeline" instead of the JS function for when visible in viewport */
+    animation: timelineItems linear forwards;
+    animation-timeline: view();
+    animation-range: 100px 400px;
+}
 
-        if (entry.isIntersecting) {
-            targetElement.classList.add('visible');
-        }
-    });
-}, {
-    rootMargin: '-150px 0px'
-});
+/* create a animation where it has to stop at */
+@keyframes timelineItems {
+    to {
+        opacity: 1;
+        left: 50%;
+    }
+}
+.career .timeline article:nth-child(even) {
+    left: 20%;
+    opacity: 0;
+    transform: translateX(calc(-100% - 110px));
+    margin-left: 60px;
 
-// For every element in the timeline (article) observe and execute function
-elements.forEach(element => {
-    observeElements.observe(element);
-});
+    /* add the animation*/
+    /* add "animation-timeline" instead of the JS function for when visible in viewport */
+    animation: timelineItems linear forwards;
+    animation-timeline: view();
+    animation-range: 100px 400px;
+    }
 ```
   
 </td>
