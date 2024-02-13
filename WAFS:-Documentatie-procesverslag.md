@@ -34,6 +34,7 @@ Started with Photoshop and searching for images I wanted to use for the parallex
 ### What did I do:
 - removing backgrounds in photoshop
 - making the parallex effect
+- Also brainstormed for the team-part of these 2 weeks
 
 ### What did I Struggle with:
 - Mostly removing and modifying the pictures I wanted to use
@@ -46,3 +47,22 @@ Started with Photoshop and searching for images I wanted to use for the parallex
 
 
 ## Wednesday 7 Feb. 2024 <a name="content3"></a>
+Wednesday is started with creating all 0f the HTML part for whole of my project. This way, I knew where I wanted to focus on which parts neede some more attention. Starting with the parallex effect which was pretty much done and after that came the timeline, I had no idea how i wanted to creat it yet but based on the concept I had, I put semantic tags an classes where needed. For the other sections I did the same. When the whole HTML was done, i started with the footer because that was the easiest part to begin with. After that i started with the timeline section which gave me small headaches. Around 16:00 we had a "weekly-nerd" college.
+
+### What did I do:
+- Creating all HTML tags
+- Finished footer part
+- Started on Timeline section
+- writing helpful notes from the weekly-nerd college
+
+### What did I Struggle with:
+- How to get timeline items to fade-in from the side (now fixed with CSS insetad of JS (see image))
+
+| From | To |
+|-------|-------|
+| <img src="https://github.com/Kboere/web-app-from-scratch-2324/assets/112857604/540c32b1-41d8-47ef-a51f-5539626bdee7" alt="image of JS" width="50%"> <img src="https://github.com/Kboere/web-app-from-scratch-2324/assets/112857604/5e04da28-354a-437a-bbb3-84686cef7175" alt="image of JS" width="50%"> | <img src="https://github.com/Kboere/web-app-from-scratch-2324/assets/112857604/74376895-ebd3-4d9a-9ab6-e02a200abe79" alt="image of CSS" width="100%"> |
+
+
+***
+
+## Thursday 8 Feb. 2024 <a name="content4"></a>
