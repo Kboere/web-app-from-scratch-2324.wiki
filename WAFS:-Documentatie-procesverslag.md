@@ -65,6 +65,20 @@ Wednesday is started with creating all 0f the HTML part for whole of my project.
 
 ***
 
+## Monday 12 Feb. 2024 <a name="content4"></a>
+
+
+### What did I do:
+- Making a little design
+- Making a template
+- Making the darkmode button
+
+### What did I Struggle with:
+- The CSS animation we wanted to make was quit easy but positioning was a bit of struggle since I had a overlapping issue with other DOM elements. Together with Quiten we resolved the problem
+
+***
+
+
 ## Monday 12 Feb. 2024 <a name="content6"></a>
 Monday we started with the team on our project. We had made some little sketches, but I decided to make a little design to give more of a feeling to it. After that I made a start of the project by creating all the files we needed and made a template so the other ones only had to play with CSS animation. The fetching part was something Quinten would do, but everything else was done
 
