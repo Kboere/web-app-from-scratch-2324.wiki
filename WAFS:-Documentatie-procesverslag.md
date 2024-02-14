@@ -65,16 +65,24 @@ Wednesday is started with creating all 0f the HTML part for whole of my project.
 
 ***
 
-## Monday 12 Feb. 2024 <a name="content4"></a>
+## Thursday 8 Feb. 2024 <a name="content4"></a>
+Today I wanted to finish all CSS and JS code for this project. We had set a deadline, as a group on Friday for having our "personal projects" done. Starting with the "projects section" I searched for a random duck API (see sources) which could help me load some random images for the front-face of a flip-box. After I had found the API I started to put the CSS for this section in so that all 6 items would be in rows of 3. After that I searched in the documentation on how to implement the API. The documentation isn'y that well documented as in that there isn't a lot of info. So with the knowledge I had a started to code the fetch function, but hadn't thought of how I wanted to get a random image in each "project box" so that is where I asked Chat GPT on how to do that with a foreach, because I knew I wanted to use that. That also were som troubles begin because I got a CORS error... after a while I decided to change from API source and start using "Unsplash" which had way better documentation and also didn't got the CORS error. One tiny disadvantage is that I had to use a "Client ID" which isn't set in a .ENV file because I dont use a Node server. So for future improvements I could do that.
 
 
 ### What did I do:
-- Making a little design
-- Making a template
-- Making the darkmode button
+- Searching a duck API
+- Finishing CSS and JS for this project
+- Searching for documentation
 
 ### What did I Struggle with:
-- The CSS animation we wanted to make was quit easy but positioning was a bit of struggle since I had a overlapping issue with other DOM elements. Together with Quiten we resolved the problem
+- With the first API I used, I was struggeling with the CORS error (Fixed by using a different API)
+- How to get the source url of a random duck image in the src of an img tag
+- not a real struggle, but learnt a flip-box could be done with CSS instead of JS
+
+## error which i didn't know how to fix:
+```JS
+Access to fetch at 'https://random-d.uk/api/v2/randomimg' from origin 'http://localhost:5500' has been blocked by CORS policy: No 'Access-Control-Allow-Origin' header is present on the requested resource. If an opaque response serves your needs, set the request's mode to 'no-cors' to fetch the resource with CORS disabled.
+```
 
 ***
 
