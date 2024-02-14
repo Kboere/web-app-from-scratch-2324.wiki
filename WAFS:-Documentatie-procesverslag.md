@@ -86,6 +86,20 @@ Access to fetch at 'https://random-d.uk/api/v2/randomimg' from origin 'http://lo
 
 ***
 
+## Friday 9 Feb. 2024 <a name="content5"></a>
+Today was the deadline for our "personal page". So I started refactoring the code and checked with W3C on how semanticly correct my code was. I resolved the errors I had and thought about what extra's i could add to the site to make it a bit more interactive. Since we had the duck as our main character is thought about having a 3D-model of the duck, which you could interact with. So searching the interwebs, I found that Spline was the quickest and best option to use for now. In the future this could hopefully be done with Three.JS which Spline is also build up on. I did need to make my duck in 3D by using blender, but that is a task for another day!
+
+### What did I do:
+- Refactoring code + adding explanation
+- Searching for a appropriate 3d viewer
+- Writing the code documentation etc.
+
+### What did I Struggle with:
+- finding the best way to display a 3D model
+
+
+***
+
 
 ## Monday 12 Feb. 2024 <a name="content6"></a>
 Monday we started with the team on our project. We had made some little sketches, but I decided to make a little design to give more of a feeling to it. After that I made a start of the project by creating all the files we needed and made a template so the other ones only had to play with CSS animation. The fetching part was something Quinten would do, but everything else was done
