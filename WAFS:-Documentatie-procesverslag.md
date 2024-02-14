@@ -117,11 +117,13 @@ Monday we started with the team on our project. We had made some little sketches
 
 
 ## Tuesday 13 Feb. 2024 <a name="content7"></a>
-Today is started with cleaning up all the browser tabs I had open and writing all of my sources done that I had used as far. Also Realised after seeing some CSS animations that part of my JS code could be removed and so I did. Instead of 60 extra lines of JS i only had 6 more CSS lines, so a HUUGEE improvement! Also helped with the team-part of the project. made some changes in the repo so that others could clone the right repo and could made their own branch. Also fixed the documentation of the last 3 days I had worked on the project.
+Today is started with cleaning up all the browser tabs I had open and writing all of my sources done that I had used as far. Also Realised after seeing some CSS animations that part of my JS code could be removed and so I did. Instead of 60 extra lines of JS i only had 6 more CSS lines, so a HUUGEE improvement! Also helped with the team-part of the project. made some changes in the repo so that others could clone the right repo and could made their own branch. Also fixed the documentation of the last 3 days I had worked on the project. In the evening I thought about the duck I still had to make 3D so that's what I did. This took some time but was really fun to do!
 
 ### What did I do:
 - Writing documentation
 - cleaning up and adding some CSS animations
+- Making my duck in blender
 
 ### What did I Struggle with:
 - Nothing really, most of all of the work was pretty much done
+- exporting blender model to spline
