@@ -285,11 +285,27 @@ In this section I wanted to load rondom duck images for projects there have been
 // Flipbox elementen variabelen
 const duckImages = document.querySelectorAll('.flip-box-front img');
 
+// Function to show loading state
+function showLoadingState() {
+    const loadingStateImages = document.querySelectorAll('.loading-state');
+    loadingStateImages.forEach(image => {
+        image.style.display = 'block'; // Hide loading state image
+    });
+}
+
+// Function to hide loading state
+function hideLoadingState() {
+    const loadingStateImages = document.querySelectorAll('.loading-state');
+    loadingStateImages.forEach(image => {
+        image.style.display = 'none'; // Hide loading state image
+    });
+}
+
 // Async Function to fetch random duck images
 // only fetch 3 (count=3) else the amount of fetch-able images will be exceeded to quick and no images will be fetched. there is how ever a back-up image
 async function fetchDuckImages() {
     try {
-        const response = await fetch('https://api.unsplash.com/photos/random?query=duck&count=3&client_id=client-id-hier');
+        const response = await fetch('https://api.unsplash.com/photos/random?query=duck&count=3&client_id=${Client_ID}');
         const data = await response.json();
         return data;
     } catch (error) {
@@ -299,16 +315,33 @@ async function fetchDuckImages() {
 
 // async Function to update duck images
 // Store random duck images in a variable
-// Then for every random image (3), put them in a ".flip-box-front img" with the correct src an alt attribute or put "duck image if there is no description
+// Then for every random image (3), put them in a ".duck-image" dom element (img) with the correct src an alt attribute or put "duck image if there is no description. and set display on block
 async function updateDuckImages() {
     try {
+        // Show loading state
+        showLoadingState();
+
         const imagesData = await fetchDuckImages();
+        const duckImages = document.querySelectorAll('.duck-image');
+
         imagesData.forEach((imageData, index) => {
             duckImages[index].src = imageData.urls.regular;
             duckImages[index].alt = imageData.alt_description || 'Duck Image';
+            duckImages[index].style.display = 'block'; // Display duck image
         });
+
+        // Hide loading state after images are loaded
+        hideLoadingState();
     } catch (error) {
         console.error('Error updating duck images:', error);
+        // Show loading state in case of error
+        showLoadingState();
+        
+        // Hide duck images in case of error
+        const duckImages = document.querySelectorAll('.duck-image');
+        duckImages.forEach(image => {
+            image.style.display = 'none';
+        });
     }
 }
 
